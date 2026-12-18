@@ -1,0 +1,17 @@
+{
+  "name": "Dinosaur Meteor Survival",
+  "short_name": "Dino Survival",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#1a0f0d",
+  "theme_color": "#1e1210",
+  "icons": [
+    {
+      "src": "./dinosaur-meteor-survival-title1.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
