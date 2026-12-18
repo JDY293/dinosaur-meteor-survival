@@ -329,6 +329,29 @@
       g.destroy();
     }
   }
+  class SplashScene extends Phaser.Scene {
+    constructor() { super('SplashScene'); }
+
+    preload() {
+      this.load.image('title_cover', './dinosaur-meteor-survival-title2.png');
+    }
+
+    create() {
+      generateTextures(this);
+
+      // 로딩(스플래시) 화면에 title2 이미지를 꽉 차게 표시
+      const cover = this.add.image(WIDTH / 2, HEIGHT / 2, 'title_cover');
+      cover.setDisplaySize(WIDTH, HEIGHT);
+
+      // 약 1.8초 뒤 부드럽게 페이드아웃 후 원래 메인 화면으로 이동
+      this.time.delayedCall(1800, () => {
+        this.cameras.main.fadeOut(400, 26, 15, 13);
+        this.cameras.main.once('camerafadeoutcomplete', () => {
+          this.scene.start('MainMenu');
+        });
+      });
+    }
+  }
 
   class MainMenuScene extends Phaser.Scene {
     constructor() { super('MainMenu'); }
