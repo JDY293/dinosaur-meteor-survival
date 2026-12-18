@@ -911,6 +911,6 @@
       autoCenter: Phaser.Scale.CENTER_BOTH,
     },
     backgroundColor: '#1a0f0d',
-    scene: [MainMenuScene, SettingsScene, GameScene, GameOverScene],
+    scene: [SplashScene, MainMenuScene, SettingsScene, GameScene, GameOverScene],
   });
 })();
